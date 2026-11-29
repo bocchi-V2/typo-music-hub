@@ -16528,6 +16528,71 @@ const ANIMES = [
     "coverFallback": "https://media.kitsu.app/anime/poster_images/5940/medium.jpg",
     "anifumeUrl": "https://anifume.com/?s=Ao%20no%20Exorcist",
     "mood": "hype"
+  },
+  {
+    "id": 1217,
+    "name": "Rosario to Vampire",
+    "nameTH": "Rosario to Vampire",
+    "genre": [
+      "อนิเมะ",
+      "ยอดนิยม"
+    ],
+    "coverUrl": "https://media.kitsu.app/anime/poster_images/2706/medium.jpg",
+    "coverFallback": "https://media.kitsu.app/anime/poster_images/2706/medium.jpg",
+    "anifumeUrl": "https://anifume.com/?s=Rosario%20to%20Vampire",
+    "mood": "hype"
+  },
+  {
+    "id": 1218,
+    "name": "Usagi Drop",
+    "nameTH": "Usagi Drop",
+    "genre": [
+      "อนิเมะ",
+      "ยอดนิยม"
+    ],
+    "coverUrl": "https://media.kitsu.app/anime/poster_images/6060/medium.jpg",
+    "coverFallback": "https://media.kitsu.app/anime/poster_images/6060/medium.jpg",
+    "anifumeUrl": "https://anifume.com/?s=Usagi%20Drop",
+    "mood": "hype"
+  },
+  {
+    "id": 1219,
+    "name": "Bakemono no Ko",
+    "nameTH": "Bakemono no Ko",
+    "genre": [
+      "อนิเมะ",
+      "ยอดนิยม"
+    ],
+    "coverUrl": "https://media.kitsu.app/anime/poster_images/10065/medium.jpg",
+    "coverFallback": "https://media.kitsu.app/anime/poster_images/10065/medium.jpg",
+    "anifumeUrl": "https://anifume.com/?s=Bakemono%20no%20Ko",
+    "mood": "hype"
+  },
+  {
+    "id": 1220,
+    "name": "Little Witch Academia (TV)",
+    "nameTH": "Little Witch Academia (TV)",
+    "genre": [
+      "อนิเมะ",
+      "ยอดนิยม"
+    ],
+    "coverUrl": "https://media.kitsu.app/anime/poster_images/12272/medium.jpg",
+    "coverFallback": "https://media.kitsu.app/anime/poster_images/12272/medium.jpg",
+    "anifumeUrl": "https://anifume.com/?s=Little%20Witch%20Academia%20(TV)",
+    "mood": "hype"
+  },
+  {
+    "id": 1221,
+    "name": "Owari no Seraph: Nagoya Kessen-hen",
+    "nameTH": "Owari no Seraph: Nagoya Kessen-hen",
+    "genre": [
+      "อนิเมะ",
+      "ยอดนิยม"
+    ],
+    "coverUrl": "https://media.kitsu.app/anime/poster_images/10082/medium.jpg",
+    "coverFallback": "https://media.kitsu.app/anime/poster_images/10082/medium.jpg",
+    "anifumeUrl": "https://anifume.com/?s=Owari%20no%20Seraph%3A%20Nagoya%20Kessen-hen",
+    "mood": "hype"
   }
 ];
 
@@ -1168260,6 +1168325,1256 @@ const SONGS = [
     ],
     "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ K: Seven Stories Movie 3 - Side:Green - Uwagaki Sekai",
     "typoIdea": "ฟอนต์สีสันสดใส ลูกเล่นเลื่อนนุ่มนวลตามจังหวะ"
+  },
+  {
+    "id": 41805,
+    "title": "Chú Tiểu Ngây Thơ",
+    "artist": "Nguyen Phu Quy",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/88/61/e78861df-c59e-cce9-1ecc-009ace3242fc/199066414927.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/8a/d5/ea8ad5fc-1ece-d373-8eec-be94ab494815/mzaf_16794825489460019853.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Ch%C3%BA%20Ti%E1%BB%83u%20Ng%C3%A2y%20Th%C6%A1%20Nguyen%20Phu%20Quy",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตVN"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 396,
+    "animeMatch": [
+      396
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Bocchi the Rock!",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41806,
+    "title": "witch",
+    "artist": "DPR ARTIC & DPR IAN",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/47/5f/3b475f0f-407c-1f79-edec-022126bea7c5/711641290186.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f0/77/4bf077c0-ff92-4a54-a587-a00d9545c561/mzaf_10720251206129458471.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/witch%20DPR%20ARTIC%20%26%20DPR%20IAN",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตVN"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 1063,
+    "animeMatch": [
+      1063
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Shinmai Maou no Testament",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41807,
+    "title": "Nine Worlds to One",
+    "artist": "RavenstrikeX",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/e1/88/b3e18866-328b-8c09-7d3a-d56e042a2486/711209741082-copy-c2cbb707.png/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/90/88/c5908876-7af5-0dad-26d8-be9e31ac2e99/mzaf_6351220835302053616.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Nine%20Worlds%20to%20One%20RavenstrikeX",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตUS"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "en",
+    "animeId": 691,
+    "animeMatch": [
+      691
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ High School Fleet",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41808,
+    "title": "Good Night Formosa",
+    "artist": "Fire EX.",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/f5/83/mzi.avfqkdug.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5b/cd/325bcd1b-8145-4a21-ea12-f811f1efc8cb/mzaf_9862685217528187717.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Good%20Night%20Formosa%20Fire%20EX.",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตTW"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 526,
+    "animeMatch": [
+      526
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Takt Op. Destiny",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41809,
+    "title": "梦游记 (Live)",
+    "artist": "Zhou Shen",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/19/e1/5e19e13e-1827-da5f-92f4-b2370dc50e40/4896043844321.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/ec/40/76ec4063-1a5c-852b-d435-6fbbdc71738a/mzaf_3428307879963583229.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/%E6%A2%A6%E6%B8%B8%E8%AE%B0%20(Live)%20Zhou%20Shen",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตTW"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 650,
+    "animeMatch": [
+      650
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Akudama Drive",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41810,
+    "title": "minable",
+    "artist": "Katrine Sansregret",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/da/8d/27da8da9-ea26-2f64-f10f-48b960a30775/5034644009827.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/e5/e8/01e5e808-e897-bad4-e268-1a7c879b89e6/mzaf_11293544159171154437.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/minable%20Katrine%20Sansregret",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตFR"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 496,
+    "animeMatch": [
+      496
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต FR เหมาะตัดต่อคลิปไทโปคู่กับ Girls' Frontline",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41811,
+    "title": "Lost in the Night",
+    "artist": "Arwi Scirocco",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a6/db/e4a6dbf7-fa1d-1c0a-e003-d42b3fa1e29a/859752039444_cover.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/dc/47/f0dc47f5-3434-bf79-7545-5f57e4334bee/mzaf_12577200600542270216.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Lost%20in%20the%20Night%20Arwi%20Scirocco",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตID"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 1067,
+    "animeMatch": [
+      1067
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต ID เหมาะตัดต่อคลิปไทโปคู่กับ Tokyo Ghoul √A",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41812,
+    "title": "Make It Count",
+    "artist": "Jaxson Ryder",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/f9/c0/27f9c0e8-ee45-d2fa-76e1-ff0c65608cd8/artwork.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/94/f2/8f94f288-f650-4337-3aa0-9f72556c60dd/mzaf_4452604149510459664.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Make%20It%20Count%20Jaxson%20Ryder",
+    "mood": "chill",
+    "tags": [
+      "คันทรี่",
+      "อะคูสติก",
+      "อบอุ่น",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตVN"
+    ],
+    "bpm": "ปานกลาง (95 BPM)",
+    "lang": "en",
+    "animeId": 127,
+    "animeMatch": [
+      127
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Akuyaku Reijou Tensei Oji-san",
+    "typoIdea": "ฟอนต์สไตล์คราฟต์ สีอุ่นน้ำตาล เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41813,
+    "title": "lầu cao một bóng",
+    "artist": "Nguyen Khanh Sang",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/29/a8/8b29a80f-fdd0-0cc1-ebdb-1f0ded635b2b/artwork.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/76/63/e176635f-2a12-2ce2-9e86-8d9e6aae8fce/mzaf_13371990031195063584.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/l%E1%BA%A7u%20cao%20m%E1%BB%99t%20b%C3%B3ng%20Nguyen%20Khanh%20Sang",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตVN"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 125,
+    "animeMatch": [
+      125
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Magic Maker: Isekai Mahou no Tsukurikata",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41814,
+    "title": "Hasta Que Me Olvídes",
+    "artist": "Luis Miguel",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/b7/f3/e0b7f3c2-5a53-3fc3-3bae-11bf04319ee7/mzi.ykgmlzmk.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/94/c7/0494c7be-6bc6-8d03-c99e-b431caebe1c8/mzaf_9090499315098326920.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Hasta%20Que%20Me%20Olv%C3%ADdes%20Luis%20Miguel",
+    "mood": "chill",
+    "tags": [
+      "ลาติน",
+      "Reggaeton",
+      "สนุก",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตMX"
+    ],
+    "bpm": "ปานกลาง (105 BPM)",
+    "lang": "en",
+    "animeId": 692,
+    "animeMatch": [
+      692
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ Toaru Kagaku no Railgun T",
+    "typoIdea": "ฟอนต์สีสันสดใส ลูกเล่นเลื่อนนุ่มนวลตามจังหวะ"
+  },
+  {
+    "id": 41815,
+    "title": "Promise Me",
+    "artist": "Beverley Craven",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/5e/02/fd/mzi.xolxonhs.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/72/61/fc7261b7-3e74-8afa-5623-cffca934bc14/mzaf_15511260816597609944.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Promise%20Me%20Beverley%20Craven",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตFR"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 1173,
+    "animeMatch": [
+      1173
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต FR เหมาะตัดต่อคลิปไทโปคู่กับ Welcome to the N.H.K.",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41816,
+    "title": "Color",
+    "artist": "PUPPET SUNSUN",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/e8/9b/5be89b55-6fdb-76a6-a062-f06201d10d5a/711641162735.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/c5/af/21c5afa4-eab1-e0fa-59a5-dbb8b4be98f0/mzaf_3909643983772793712.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Color%20PUPPET%20SUNSUN",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 541,
+    "animeMatch": [
+      541
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Fena: Pirate Princess",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41817,
+    "title": "โต๊ะริม (Melt)",
+    "artist": "NONT TANONT",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/70/fe/5d70fe6e-f3e4-c874-a2de-e4ecd186bf80/cover.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/5f/f4/f45ff486-6fa0-9df5-9d58-8ed552c86140/mzaf_5412811150878921175.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/%E0%B9%82%E0%B8%95%E0%B9%8A%E0%B8%B0%E0%B8%A3%E0%B8%B4%E0%B8%A1%20(Melt)%20NONT%20TANONT",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตTH"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "th",
+    "animeId": 91,
+    "animeMatch": [
+      91
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TH เหมาะตัดต่อคลิปไทโปคู่กับ Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita 2",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41818,
+    "title": "Kamigami no Tasuki",
+    "artist": "Keisuke Kuwata",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/6e/37/566e3730-d880-2bae-d864-4376a619dc49/VEATP-46105.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/de/54/f2de5448-caed-85cc-1bb6-f08b305ecdce/mzaf_7090311139779705327.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Kamigami%20no%20Tasuki%20Keisuke%20Kuwata",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 1205,
+    "animeMatch": [
+      1205
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Gintama'",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41819,
+    "title": "Fly U Out",
+    "artist": "Lucky Daye & Leon Thomas",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/c7/90/90c79044-4e3a-558a-a217-a1717cdfe2fc/054391216953.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/e7/70/c7e77063-3e1b-74f9-32ca-98828bca7999/mzaf_15647044438000166776.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Fly%20U%20Out%20Lucky%20Daye%20%26%20Leon%20Thomas",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตUS"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 826,
+    "animeMatch": [
+      826
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Assassins Pride",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41820,
+    "title": "Keep Being Kind",
+    "artist": "EmptyORio",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/28/00/f628008e-e7bc-a06e-c240-49fd4c03b2c3/199806943076.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/9a/15/2c9a1525-3dba-a23f-cee5-4ab9e64eba9f/mzaf_18318777336510865134.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Keep%20Being%20Kind%20EmptyORio",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตTW"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 983,
+    "animeMatch": [
+      983
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Comic Girls",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41821,
+    "title": "En Las Alturas / In The Highest",
+    "artist": "Anthony Ramos",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/1a/15/9a1a15ac-bd17-402c-e5a6-94ee0692533c/711641185659.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/b2/0e/84b20e5f-0092-c6cb-1e1c-65ea0c9f80bc/mzaf_9071083940242798314.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/En%20Las%20Alturas%20%2F%20In%20The%20Highest%20Anthony%20Ramos",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตUS"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 231,
+    "animeMatch": [
+      231
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Dekisokonai to Yobareta Moto Eiyuu wa, Jikka kara Tsuihou Sareta node Suki Katte ni Ikiru Koto ni Shita",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41822,
+    "title": "Desperate Survivor",
+    "artist": "Mika Nakashima",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/bf/58/83bf5854-345f-30d0-5c10-6803a8b9c025/4547366865400.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/3a/51/283a5170-c71d-2fe3-7690-515299158d36/mzaf_11810445825979325756.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Desperate%20Survivor%20Mika%20Nakashima",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 273,
+    "animeMatch": [
+      273
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41823,
+    "title": "Unless It’s You",
+    "artist": "Keke Palmer",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/34/37/cc3437c2-a4b7-c410-6ae4-c6448325fd01/039911129678_Cover.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/2e/a7/752ea74b-ece2-6754-ae2b-475807bae04b/mzaf_13060225148126527967.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Unless%20It%E2%80%99s%20You%20Keke%20Palmer",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตUS"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 598,
+    "animeMatch": [
+      598
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Mashiro no Oto",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41824,
+    "title": "YYZ",
+    "artist": "Rush",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/39/78/19397873-9581-13e0-07f3-3071f38527ac/12UMGIM19114.rgb.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/db/c1/1bdbc13b-48c5-a386-91e1-9fd8e735b6b8/mzaf_6548949827648861405.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/YYZ%20Rush",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตBR"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "en",
+    "animeId": 1017,
+    "animeMatch": [
+      1017
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต BR เหมาะตัดต่อคลิปไทโปคู่กับ Wistoria: Wand and Sword",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41825,
+    "title": "Yoru to Ao",
+    "artist": "supercell",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/5b/14/f25b14d9-642b-de9e-d102-4e46b564cffc/4547366865370.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/b3/9c/28b39caf-ebc2-1051-407f-c5c46ca4454a/mzaf_13984514189715707129.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Yoru%20to%20Ao%20supercell",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 345,
+    "animeMatch": [
+      345
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Skip to Loafer",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41826,
+    "title": "Capítulo 4 Versículo 3 (Ao Vivo)",
+    "artist": "Racionais MC's",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/64/92/e0/6492e0c9-3f9a-0bf5-87f6-0e3200979b6e/0.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/02/0a/36020abf-4fe8-a0b6-045f-d23e056c4198/mzaf_9503904798497386207.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Cap%C3%ADtulo%204%20Vers%C3%ADculo%203%20(Ao%20Vivo)%20Racionais%20MC's",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตBR"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "en",
+    "animeId": 1130,
+    "animeMatch": [
+      1130
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต BR เหมาะตัดต่อคลิปไทโปคู่กับ Kuroko no Basket",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41827,
+    "title": "Santa Claus Llegó a La Ciudad",
+    "artist": "Luis Miguel",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/fa/a3/47/mzi.hiaqptsd.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/86/38/d58638d1-9315-99bf-2586-5dfe6565ea3b/mzaf_17437398005299082555.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Santa%20Claus%20Lleg%C3%B3%20a%20La%20Ciudad%20Luis%20Miguel",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตMX"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 1154,
+    "animeMatch": [
+      1154
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ Dragon Ball GT",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41828,
+    "title": "Unbalance",
+    "artist": "Hatsuboshi Gakuen, Tsubame Amaya & Mao Arimura",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/1e/c8/341ec847-ddae-f350-2cef-ab73c830c8cc/PA00244198_0_258733_jacket.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/ba/02/38ba0259-946f-ef22-8380-96d9093672f2/mzaf_12391982927186890785.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Unbalance%20Hatsuboshi%20Gakuen%2C%20Tsubame%20Amaya%20%26%20Mao%20Arimura",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 209,
+    "animeMatch": [
+      209
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ THE NEW GATE",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41829,
+    "title": "Jyuugoya",
+    "artist": "&TEAM",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/b3/44/f0b3448c-69df-a921-c61d-0beb99927af1/24UM1IM31910.rgb.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/61/1e/5a611e41-ce4d-9383-a094-f8e1d9512c40/mzaf_3394438346131702401.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Jyuugoya%20%26TEAM",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 488,
+    "animeMatch": [
+      488
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Princess Connect! Re:Dive",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41830,
+    "title": "All Star",
+    "artist": "Smash Mouth",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ab/6f/5f/ab6f5f79-fe60-a6b9-c47c-cecf0e491be0/06UMGIM04334.rgb.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/03/ef/b003ef4c-1a22-6b15-e851-fb106ad96a3b/mzaf_3320656447657988367.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/All%20Star%20Smash%20Mouth",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตUS"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 36,
+    "animeMatch": [
+      36
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Dandelion",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41831,
+    "title": "連名帶姓",
+    "artist": "aMEI",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ea/32/4aea3283-2bcf-c075-ad2d-c48bf6e19dcd/cover.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/6f/4b/8d6f4b16-ce51-36a4-8dac-7ab8509263c7/mzaf_4423753190257538087.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/%E9%80%A3%E5%90%8D%E5%B8%B6%E5%A7%93%20aMEI",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตTW"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 726,
+    "animeMatch": [
+      726
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41832,
+    "title": "El Teléfono",
+    "artist": "Héctor El Father & Wisin & Yandel",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/62/03/fb6203d4-34ea-24bb-6ed1-e3c8a272988b/00602517495678.rgb.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/10/b9/6a10b945-527d-5f3d-75b6-abb32c2b049b/mzaf_2756084448833458478.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/El%20Tel%C3%A9fono%20H%C3%A9ctor%20El%20Father%20%26%20Wisin%20%26%20Yandel",
+    "mood": "chill",
+    "tags": [
+      "ลาติน",
+      "Reggaeton",
+      "สนุก",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตMX"
+    ],
+    "bpm": "ปานกลาง (105 BPM)",
+    "lang": "en",
+    "animeId": 438,
+    "animeMatch": [
+      438
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ Tokyo Mew Mew New ♡",
+    "typoIdea": "ฟอนต์สีสันสดใส ลูกเล่นเลื่อนนุ่มนวลตามจังหวะ"
+  },
+  {
+    "id": 41833,
+    "title": "CÔ ĐƠN ANH CŨNG VUI (feat. WEAN, KIMLONG, Xuân Định K.Y & DILLAN)",
+    "artist": "TINH HÀ \"SAY HI\"",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/de/3a/eade3a2d-cd66-2730-212b-4081faffdb12/196874588567.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/97/0d/04970d47-007b-c9f9-d2b1-41e47413bb2d/mzaf_3373365836778377660.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/C%C3%94%20%C4%90%C6%A0N%20ANH%20C%C5%A8NG%20VUI%20(feat.%20WEAN%2C%20KIMLONG%2C%20Xu%C3%A2n%20%C4%90%E1%BB%8Bnh%20K.Y%20%26%20DILLAN)%20TINH%20H%C3%80%20%22SAY%20HI%22",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตVN"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 41,
+    "animeMatch": [
+      41
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Enen no Shouboutai: San no Shou Part 2",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41834,
+    "title": "Metamorphose",
+    "artist": "Hatsuboshi Gakuen & Kanae Hiwatari",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/bb/cd/7abbcd8a-5153-17f1-6c5d-f3785430f89a/PA00242657_0_258297_jacket.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/97/0d/03970d1b-824c-68c1-b100-e3e64da93a0b/mzaf_15021523197662097782.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Metamorphose%20Hatsuboshi%20Gakuen%20%26%20Kanae%20Hiwatari",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 549,
+    "animeMatch": [
+      549
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Higurashi no Naku Koro ni Sotsu",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41835,
+    "title": "Kalimutan Ka",
+    "artist": "Skusta Clee",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/b7/5e/a1b75ea7-1abe-a73a-eabe-4a2aa6e9bdf7/199282337598_cover.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/c0/92/76c092af-b75e-e2eb-3c40-3bf5ca13db98/mzaf_10379499578487582286.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Kalimutan%20Ka%20Skusta%20Clee",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตPH"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 368,
+    "animeMatch": [
+      368
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต PH เหมาะตัดต่อคลิปไทโปคู่กับ Kyokou Suiri Season 2",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41836,
+    "title": "Cross Over!",
+    "artist": "Uzuki Shimamura (CV: Ayaka Ohashi), Rin Shibuya (CV: Ayaka Fukuhara), Mio Honda (CV: Sayuri Hara), Akari Tsujino (CV: Megu Umezawa), Akira Sunazuka (CV: Miyu Tomita) & Riamu Yumemi (CV: Seena Hoshiki)",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/17/0d/ed170d71-a923-ab73-852c-04e6fcbe3ae3/COKM-46681.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/09/46/57094607-cf28-152b-771b-530f427f2a4d/mzaf_8574905546100831637.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Cross%20Over!%20Uzuki%20Shimamura%20(CV%3A%20Ayaka%20Ohashi)%2C%20Rin%20Shibuya%20(CV%3A%20Ayaka%20Fukuhara)%2C%20Mio%20Honda%20(CV%3A%20Sayuri%20Hara)%2C%20Akari%20Tsujino%20(CV%3A%20Megu%20Umezawa)%2C%20Akira%20Sunazuka%20(CV%3A%20Miyu%20Tomita)%20%26%20Riamu%20Yumemi%20(CV%3A%20Seena%20Hoshiki)",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 553,
+    "animeMatch": [
+      553
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Deatte 5-byou de Battle",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41837,
+    "title": "flash",
+    "artist": "MAN WITH A MISSION",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/27/61/d927613b-bc52-9716-5dbb-4a985d887c44/4547366869620.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/86/83/d28683b1-c67d-96aa-7a87-c2c72d880bf0/mzaf_8313140055273651824.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/flash%20MAN%20WITH%20A%20MISSION",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "jp",
+    "animeId": 51,
+    "animeMatch": [
+      51
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai Sareru",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41838,
+    "title": "STAR feat. AiNA THE END, AKLO",
+    "artist": "ZORN",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/f3/51/0df35199-17a3-00cb-236f-87a22cbfdd84/4500000096684.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/b1/58/84b15874-df94-1ac8-1385-398282e3bb37/mzaf_776073773328092561.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/STAR%20feat.%20AiNA%20THE%20END%2C%20AKLO%20ZORN",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "jp",
+    "animeId": 897,
+    "animeMatch": [
+      897
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ K: Return of Kings",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41839,
+    "title": "Rose: Kinjirareta Ai",
+    "artist": "Tsukasa Kiryu (CV: Maki Kawase), Natsuki Kimura (CV: Kiyono Yasuno) & Chiyo Shirayuki (CV: Risa Sekiguchi)",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/64/09/ba6409de-f796-012a-9ba4-c49e82222705/COKM-46537.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/c4/8c/ffc48cdd-cd22-4633-5c2b-8ea6afb22b0b/mzaf_16827793824722138062.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Rose%3A%20Kinjirareta%20Ai%20Tsukasa%20Kiryu%20(CV%3A%20Maki%20Kawase)%2C%20Natsuki%20Kimura%20(CV%3A%20Kiyono%20Yasuno)%20%26%20Chiyo%20Shirayuki%20(CV%3A%20Risa%20Sekiguchi)",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 1021,
+    "animeMatch": [
+      1021
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ NieR:Automata Ver1.1a Part 2",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41840,
+    "title": "Hito to shite - From THE FIRST TAKE",
+    "artist": "SUPER BEAVER",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/a4/6c/31a46c72-acfb-18ef-0b71-7693c50fd583/4547366537826.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/bc/eb/06bcebf8-b438-437e-10b4-fef904b52608/mzaf_5112479335875171619.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Hito%20to%20shite%20-%20From%20THE%20FIRST%20TAKE%20SUPER%20BEAVER",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "jp",
+    "animeId": 395,
+    "animeMatch": [
+      395
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Hoshi no Samidare",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41841,
+    "title": "247 Cuộc Gọi Người Lắng Nghe",
+    "artist": "Kidz",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f6/02/96/f60296e3-99f9-f6c3-bb7c-c1d727e2d2b2/3616556603205.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/42/83/64/4283645d-ca75-d511-3fce-2e0d61dd2211/mzaf_2880838145444062985.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/247%20Cu%E1%BB%99c%20G%E1%BB%8Di%20Ng%C6%B0%E1%BB%9Di%20L%E1%BA%AFng%20Nghe%20Kidz",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตVN"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 399,
+    "animeMatch": [
+      399
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Muv-Luv Alternative",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41842,
+    "title": "Quando O Sol Se For",
+    "artist": "Detonautas",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/51/37/36/51373601-d693-2a18-20d3-f31c2811bef8/643443280563.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/29/45/ad2945a6-c301-a24c-624a-00f3bae85c33/mzaf_3488788430137867589.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Quando%20O%20Sol%20Se%20For%20Detonautas",
+    "mood": "hype",
+    "tags": [
+      "Funk",
+      "Phonk",
+      "บราซิลบีท",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตBR"
+    ],
+    "bpm": "เร็วมาก (150 BPM)",
+    "lang": "en",
+    "animeId": 1146,
+    "animeMatch": [
+      1146
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต BR เหมาะตัดต่อคลิปไทโปคู่กับ Banana Fish",
+    "typoIdea": "เอฟเฟกต์สั่นแรงตามเบส ตัวหนังสือสีเรดนีออน กระพริบตามจังหวะ"
+  },
+  {
+    "id": 41843,
+    "title": "SleepSkip",
+    "artist": "Anzu Futaba (CV: Hiromi Igarashi), Nagi Hisakawa (CV: Hina Tachibana) & Hotaru Shiragiku (CV: Satomi Amano)",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/b0/c9/71b0c997-b38e-3988-2218-f16f117181a3/COKM-46611.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/3f/8e/8c3f8ea4-159c-39b2-2eab-f776612a9646/mzaf_3713681462679711762.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/SleepSkip%20Anzu%20Futaba%20(CV%3A%20Hiromi%20Igarashi)%2C%20Nagi%20Hisakawa%20(CV%3A%20Hina%20Tachibana)%20%26%20Hotaru%20Shiragiku%20(CV%3A%20Satomi%20Amano)",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 287,
+    "animeMatch": [
+      287
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Mahoutsukai no Yome SEASON 2",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41844,
+    "title": "แผลเก่าถูกเปิด",
+    "artist": "Aof Pongsak",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/3c/2f/963c2f25-5087-1b2c-bb99-4cae4c132337/888332879682.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/61/60/c26160ca-740c-5f81-0561-25ea8fc256c3/mzaf_11926873941692340150.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/%E0%B9%81%E0%B8%9C%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%E0%B8%96%E0%B8%B9%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%20Aof%20Pongsak",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตTH"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "th",
+    "animeId": 679,
+    "animeMatch": [
+      679
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TH เหมาะตัดต่อคลิปไทโปคู่กับ Durarara!!x2 Shou",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41845,
+    "title": "Pumped Up Kicks",
+    "artist": "Bormin'",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/8d/78/498d7855-e9f8-fb81-0a6e-f4b438cdaad9/3596975182096.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/97/a3/a097a3fb-cb95-0482-7558-dd20626c78e6/mzaf_11892150074335951075.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Pumped%20Up%20Kicks%20Bormin'",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตFR"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 1006,
+    "animeMatch": [
+      1006
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต FR เหมาะตัดต่อคลิปไทโปคู่กับ Blue Box",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41846,
+    "title": "Iki",
+    "artist": "Nowlu",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/93/14/119314c4-9dfd-1105-2431-da17e49da347/4540774751433.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/79/b0/bf79b011-61a8-5be9-3a73-5ef5c2c24d39/mzaf_8484976296466917864.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Iki%20Nowlu",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 94,
+    "animeMatch": [
+      94
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Danjo no Yuujou wa Seiritsu suru? (Iya, Shinai!!)",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41847,
+    "title": "In the Christmas Bakery",
+    "artist": "Dick Brave",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/9a/a3/dc9aa33b-8ca0-5cc5-460b-1f14a23de5fa/cover.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/f0/dd/bcf0dd47-f4fe-ab40-2203-d934d10e12fd/mzaf_8080167813101752028.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/In%20the%20Christmas%20Bakery%20Dick%20Brave",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตDE"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 981,
+    "animeMatch": [
+      981
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต DE เหมาะตัดต่อคลิปไทโปคู่กับ Grancrest Senki",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41848,
+    "title": "Sotei Shinrigai -Outside Isotope-",
+    "artist": "Reika Kitakami (CV: Emi Hirayama), Julia (CV: Aimi), Kaori Sakuramori (CV: Arisa Kori), Megumi Tokoro (CV: Yukiyo Fujii) & Arisa Matsuda (CV: Rie Murakawa)",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/87/87/58878710-2a34-175f-b7ee-2b9edd658a1d/4540774751549.png/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/d1/5d/e2d15d29-2d8f-88b7-b683-f16d424fa2ee/mzaf_351290429131683137.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Sotei%20Shinrigai%20-Outside%20Isotope-%20Reika%20Kitakami%20(CV%3A%20Emi%20Hirayama)%2C%20Julia%20(CV%3A%20Aimi)%2C%20Kaori%20Sakuramori%20(CV%3A%20Arisa%20Kori)%2C%20Megumi%20Tokoro%20(CV%3A%20Yukiyo%20Fujii)%20%26%20Arisa%20Matsuda%20(CV%3A%20Rie%20Murakawa)",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 455,
+    "animeMatch": [
+      455
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Baraou no Souretsu",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41849,
+    "title": "Yasashiku Naritai",
+    "artist": "Kazuyoshi Saito",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/da/e1/36dae15f-18da-3d1d-ab82-5916e2620ebf/VICL-64120.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/3e/2c/5b3e2c69-687a-c4fe-9fbf-ab3572f2b8c1/mzaf_3948741667639141865.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Yasashiku%20Naritai%20Kazuyoshi%20Saito",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 483,
+    "animeMatch": [
+      483
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Fantasy Bishoujo Juniku Ojisan to",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41850,
+    "title": "Trendsetter",
+    "artist": "Connor Price & Haviah Mighty",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/27/eb/2627eb34-8bde-ccce-b83e-a1ff5f27f892/artwork.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/8d/2c/ca8d2c18-9008-6648-dfa4-40bcf094b972/mzaf_6415716971212488871.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Trendsetter%20Connor%20Price%20%26%20Haviah%20Mighty",
+    "mood": "hype",
+    "tags": [
+      "มันส์สะใจ",
+      "บีทกระแทก",
+      "ไวรัล",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตUS"
+    ],
+    "bpm": "เร็ว (128 BPM)",
+    "lang": "en",
+    "animeId": 114,
+    "animeMatch": [
+      114
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Twins Hinahima",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "id": 41851,
+    "title": "Jinsei No Tobira",
+    "artist": "Super Sparkle",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b3/97/d0/mzi.kvefzgyi.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/41/4c/b8414c1d-b6f6-48e6-7b88-721535d07f53/mzaf_929592512963207807.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Jinsei%20No%20Tobira%20Super%20Sparkle",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "jp",
+    "animeId": 1075,
+    "animeMatch": [
+      1075
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Black Butler",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41852,
+    "title": "Hoshi Ga Matataku Konnayoruni Game Version",
+    "artist": "supercell",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2c/5e/4e/2c5e4e14-ca1d-f030-ad89-033f7c854d15/jacket_SRQX00650B00Z_550.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/5a/ec/2f5aec52-8dd8-5ce1-59ee-dec40f214507/mzaf_4555304339451008845.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Hoshi%20Ga%20Matataku%20Konnayoruni%20Game%20Version%20supercell",
+    "mood": "hype",
+    "tags": [
+      "อนิเมะ",
+      "OP/ED",
+      "เปิดเรื่อง",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตJP"
+    ],
+    "bpm": "เร็ว (140 BPM)",
+    "lang": "jp",
+    "animeId": 486,
+    "animeMatch": [
+      486
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Sabikui Bisco",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "id": 41853,
+    "title": "Little Talks",
+    "artist": "Of Monsters and Men",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a3/a8/c2/a3a8c2ee-79ca-f4f0-8adb-0060e04432fd/12UMGIM10062.rgb.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/47/ed/2d47edef-3854-096a-c49b-f6299c83e7b1/mzaf_67984575308519465.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Little%20Talks%20Of%20Monsters%20and%20Men",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตGB"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 787,
+    "animeMatch": [
+      787
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต GB เหมาะตัดต่อคลิปไทโปคู่กับ Housekisho Richard-shi no Nazo Kantei",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "id": 41854,
+    "title": "Driving Home For Christmas",
+    "artist": "Joy Denalane, Rea Garvey & Esther Graf",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/78/d1/3878d19a-a088-3d3f-3b6b-04d4e4274abd/196873561356.jpg/600x600bb.jpg",
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a4/c8/e4a4c862-ee14-128f-758a-09d653c939be/mzaf_6888264710336128623.plus.aac.p.m4a",
+    "spotifyUrl": "https://open.spotify.com/search/Driving%20Home%20For%20Christmas%20Joy%20Denalane%2C%20Rea%20Garvey%20%26%20Esther%20Graf",
+    "mood": "chill",
+    "tags": [
+      "กรูฟนุ่ม",
+      "ฟังสบาย",
+      "สไตล์คาเฟ่",
+      "เพลงใหม่วันนี้",
+      "DailyDrop",
+      "ชาร์ตDE"
+    ],
+    "bpm": "ชิลล์ (92 BPM)",
+    "lang": "en",
+    "animeId": 877,
+    "animeMatch": [
+      877
+    ],
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต DE เหมาะตัดต่อคลิปไทโปคู่กับ Hachigatsu no Cinderella Nine",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
   }
 ];
 
@@ -1350309,5 +1351624,405 @@ const ANIME_PAIRS = [
     "badge": "✨ ประจำวันใหม่",
     "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ K: Seven Stories Movie 3 - Side:Green - Uwagaki Sekai",
     "typoIdea": "ฟอนต์สีสันสดใส ลูกเล่นเลื่อนนุ่มนวลตามจังหวะ"
+  },
+  {
+    "songId": 41805,
+    "animeId": 396,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Bocchi the Rock!",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41806,
+    "animeId": 1063,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Shinmai Maou no Testament",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41807,
+    "animeId": 691,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ High School Fleet",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41808,
+    "animeId": 526,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Takt Op. Destiny",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41809,
+    "animeId": 650,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Akudama Drive",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41810,
+    "animeId": 496,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต FR เหมาะตัดต่อคลิปไทโปคู่กับ Girls' Frontline",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41811,
+    "animeId": 1067,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต ID เหมาะตัดต่อคลิปไทโปคู่กับ Tokyo Ghoul √A",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41812,
+    "animeId": 127,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Akuyaku Reijou Tensei Oji-san",
+    "typoIdea": "ฟอนต์สไตล์คราฟต์ สีอุ่นน้ำตาล เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41813,
+    "animeId": 125,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Magic Maker: Isekai Mahou no Tsukurikata",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41814,
+    "animeId": 692,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ Toaru Kagaku no Railgun T",
+    "typoIdea": "ฟอนต์สีสันสดใส ลูกเล่นเลื่อนนุ่มนวลตามจังหวะ"
+  },
+  {
+    "songId": 41815,
+    "animeId": 1173,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต FR เหมาะตัดต่อคลิปไทโปคู่กับ Welcome to the N.H.K.",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41816,
+    "animeId": 541,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Fena: Pirate Princess",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41817,
+    "animeId": 91,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TH เหมาะตัดต่อคลิปไทโปคู่กับ Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita 2",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41818,
+    "animeId": 1205,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Gintama'",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41819,
+    "animeId": 826,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Assassins Pride",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41820,
+    "animeId": 983,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Comic Girls",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41821,
+    "animeId": 231,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Dekisokonai to Yobareta Moto Eiyuu wa, Jikka kara Tsuihou Sareta node Suki Katte ni Ikiru Koto ni Shita",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41822,
+    "animeId": 273,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41823,
+    "animeId": 598,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Mashiro no Oto",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41824,
+    "animeId": 1017,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต BR เหมาะตัดต่อคลิปไทโปคู่กับ Wistoria: Wand and Sword",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41825,
+    "animeId": 345,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Skip to Loafer",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41826,
+    "animeId": 1130,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต BR เหมาะตัดต่อคลิปไทโปคู่กับ Kuroko no Basket",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41827,
+    "animeId": 1154,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ Dragon Ball GT",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41828,
+    "animeId": 209,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ THE NEW GATE",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41829,
+    "animeId": 488,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Princess Connect! Re:Dive",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41830,
+    "animeId": 36,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Dandelion",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41831,
+    "animeId": 726,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TW เหมาะตัดต่อคลิปไทโปคู่กับ Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41832,
+    "animeId": 438,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต MX เหมาะตัดต่อคลิปไทโปคู่กับ Tokyo Mew Mew New ♡",
+    "typoIdea": "ฟอนต์สีสันสดใส ลูกเล่นเลื่อนนุ่มนวลตามจังหวะ"
+  },
+  {
+    "songId": 41833,
+    "animeId": 41,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Enen no Shouboutai: San no Shou Part 2",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41834,
+    "animeId": 549,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Higurashi no Naku Koro ni Sotsu",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41835,
+    "animeId": 368,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต PH เหมาะตัดต่อคลิปไทโปคู่กับ Kyokou Suiri Season 2",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41836,
+    "animeId": 553,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Deatte 5-byou de Battle",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41837,
+    "animeId": 51,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai Sareru",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41838,
+    "animeId": 897,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ K: Return of Kings",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41839,
+    "animeId": 1021,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ NieR:Automata Ver1.1a Part 2",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41840,
+    "animeId": 395,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Hoshi no Samidare",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41841,
+    "animeId": 399,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต VN เหมาะตัดต่อคลิปไทโปคู่กับ Muv-Luv Alternative",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41842,
+    "animeId": 1146,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต BR เหมาะตัดต่อคลิปไทโปคู่กับ Banana Fish",
+    "typoIdea": "เอฟเฟกต์สั่นแรงตามเบส ตัวหนังสือสีเรดนีออน กระพริบตามจังหวะ"
+  },
+  {
+    "songId": 41843,
+    "animeId": 287,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Mahoutsukai no Yome SEASON 2",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41844,
+    "animeId": 679,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต TH เหมาะตัดต่อคลิปไทโปคู่กับ Durarara!!x2 Shou",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41845,
+    "animeId": 1006,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต FR เหมาะตัดต่อคลิปไทโปคู่กับ Blue Box",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41846,
+    "animeId": 94,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Danjo no Yuujou wa Seiritsu suru? (Iya, Shinai!!)",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41847,
+    "animeId": 981,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต DE เหมาะตัดต่อคลิปไทโปคู่กับ Grancrest Senki",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41848,
+    "animeId": 455,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Baraou no Souretsu",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41849,
+    "animeId": 483,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Fantasy Bishoujo Juniku Ojisan to",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41850,
+    "animeId": 114,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต US เหมาะตัดต่อคลิปไทโปคู่กับ Twins Hinahima",
+    "typoIdea": "เอฟเฟกต์ Glitch กระชากตามจังหวะเบส ตัวหนังสือสีนีออนเข้ม"
+  },
+  {
+    "songId": 41851,
+    "animeId": 1075,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Black Butler",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41852,
+    "animeId": 486,
+    "category": "hype",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต JP เหมาะตัดต่อคลิปไทโปคู่กับ Sabikui Bisco",
+    "typoIdea": "ไทโปสไตล์อนิเมะ OP ตัวอักษรกระเด้งตามจังหวะ เฟดอินเท่ๆ"
+  },
+  {
+    "songId": 41853,
+    "animeId": 787,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต GB เหมาะตัดต่อคลิปไทโปคู่กับ Housekisho Richard-shi no Nazo Kantei",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
+  },
+  {
+    "songId": 41854,
+    "animeId": 877,
+    "category": "chill",
+    "badge": "✨ ประจำวันใหม่",
+    "reason": "เพลงฮิตใหม่ประจำวันจากชาร์ต DE เหมาะตัดต่อคลิปไทโปคู่กับ Hachigatsu no Cinderella Nine",
+    "typoIdea": "ไทโปตัวเขียนสไตล์โมเดิร์นสีขาวโปร่งแสง เลื่อนนุ่มนวล"
   }
 ];
