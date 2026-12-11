@@ -1,7 +1,16 @@
 {
-  "lastSyncTime": 1796884263341,
-  "dayCount": 71,
+  "lastSyncTime": 1796977125078,
+  "dayCount": 72,
   "history": [
+    {
+      "date": "11/12/2569 08:18:45",
+      "addedSongs": 50,
+      "addedAnimes": 5,
+      "skippedDuplicates": 218,
+      "failedSearches": 1,
+      "totalSongs": 42540,
+      "totalAnimes": 1291
+    },
     {
       "date": "10/12/2569 06:31:03",
       "addedSongs": 50,
@@ -510,19 +519,11 @@
       "addedAnimes": 2,
       "totalSongs": 22861,
       "totalAnimes": 1026
-    },
-    {
-      "date": "26/10/2569 20:03:25",
-      "addedSongs": 3000,
-      "addedAnimes": 0,
-      "totalSongs": 22855,
-      "totalAnimes": 1024,
-      "note": "3000 TikTok & 2024-2026 Hits Drop"
     }
   ],
-  "lastSyncDate": "2026-12-10",
-  "totalSongs": 42490,
-  "totalAnimes": 1286,
+  "lastSyncDate": "2026-12-11",
+  "totalSongs": 42540,
+  "totalAnimes": 1291,
   "totalFunk": 25,
-  "lastSyncDateStr": "10/12/2569"
+  "lastSyncDateStr": "11/12/2569"
 }
