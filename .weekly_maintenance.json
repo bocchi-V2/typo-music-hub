@@ -1,13 +1,24 @@
 {
-  "lastRun": 1796511299576,
-  "cycle": 13,
+  "lastRun": 1797144257304,
+  "cycle": 14,
   "fixes": [
     "CSS: 1015 !important overrides",
-    "Weekly Accent rotated: Aurora Purple",
-    "UI Badge updated: Theme Aurora Purple, Cache v5",
-    "Manifest version: 2.0.20261205"
+    "Weekly Accent rotated: Emerald Green",
+    "UI Badge updated: Theme Emerald Green, Cache v5",
+    "Manifest version: 2.0.20261213"
   ],
   "history": [
+    {
+      "date": "2026-12-13T06:44:17.304Z",
+      "cycle": 14,
+      "fixes": [
+        "CSS: 1015 !important overrides",
+        "Weekly Accent rotated: Emerald Green",
+        "UI Badge updated: Theme Emerald Green, Cache v5",
+        "Manifest version: 2.0.20261213"
+      ],
+      "changes": 3
+    },
     {
       "date": "2026-12-05T22:54:59.576Z",
       "cycle": 13,
@@ -111,20 +122,8 @@
         "Manifest version: 2.0.20261015"
       ],
       "changes": 4
-    },
-    {
-      "date": "2026-10-15T16:56:34.559Z",
-      "cycle": 4,
-      "fixes": [
-        "SW Cache bumped to v7",
-        "Stats updated: 724 songs, 406 anime",
-        "Weekly accent rotated: Aurora Purple",
-        "UI Badge updated: Theme Aurora Purple, Cache v7",
-        "Manifest version: 2.0.20261015"
-      ],
-      "changes": 5
     }
   ],
-  "lastRunDate": "2026-12-05T22:54:59.576Z",
+  "lastRunDate": "2026-12-13T06:44:17.304Z",
   "totalChanges": 3
 }
