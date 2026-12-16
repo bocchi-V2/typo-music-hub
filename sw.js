@@ -1,4 +1,4 @@
-const CACHE_NAME = 'haimiya-typo-2.20261215.13.1797340049';
+const CACHE_NAME = 'haimiya-typo-2.20261216.7.1797407424';
 const AUDIO_CACHE_NAME = 'haimiya-audio-vault';
 
 // ไฟล์ที่ต้องแคชเพื่อให้แอพทำงานแบบ offline ได้ 100%
