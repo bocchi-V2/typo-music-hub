@@ -1,7 +1,16 @@
 {
-  "lastSyncTime": 1798148773104,
-  "dayCount": 92,
+  "lastSyncTime": 1798167134636,
+  "dayCount": 93,
   "history": [
+    {
+      "date": "25/12/2569 02:52:14",
+      "addedSongs": 41,
+      "addedAnimes": 5,
+      "skippedDuplicates": 662,
+      "failedSearches": 12,
+      "totalSongs": 43552,
+      "totalAnimes": 1368
+    },
     {
       "date": "24/12/2569 21:46:13",
       "addedSongs": 48,
@@ -532,20 +541,11 @@
       "failedSearches": 6,
       "totalSongs": 40687,
       "totalAnimes": 1101
-    },
-    {
-      "date": "11/11/2569 23:14:49",
-      "addedSongs": 50,
-      "addedAnimes": 5,
-      "skippedDuplicates": 305,
-      "failedSearches": 6,
-      "totalSongs": 40637,
-      "totalAnimes": 1096
     }
   ],
-  "lastSyncDate": "2026-12-24",
-  "totalSongs": 43511,
-  "totalAnimes": 1363,
+  "lastSyncDate": "2026-12-25",
+  "totalSongs": 43552,
+  "totalAnimes": 1368,
   "totalFunk": 25,
   "lastSyncDateStr": "25/12/2569"
 }
