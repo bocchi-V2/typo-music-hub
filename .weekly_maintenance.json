@@ -1,13 +1,24 @@
 {
-  "lastRun": 1797144257304,
-  "cycle": 14,
+  "lastRun": 1798317493314,
+  "cycle": 15,
   "fixes": [
     "CSS: 1015 !important overrides",
-    "Weekly Accent rotated: Emerald Green",
-    "UI Badge updated: Theme Emerald Green, Cache v5",
-    "Manifest version: 2.0.20261213"
+    "Weekly Accent rotated: Cyber Cyan",
+    "UI Badge updated: Theme Cyber Cyan, Cache v5",
+    "Manifest version: 2.0.20261226"
   ],
   "history": [
+    {
+      "date": "2026-12-26T20:38:13.314Z",
+      "cycle": 15,
+      "fixes": [
+        "CSS: 1015 !important overrides",
+        "Weekly Accent rotated: Cyber Cyan",
+        "UI Badge updated: Theme Cyber Cyan, Cache v5",
+        "Manifest version: 2.0.20261226"
+      ],
+      "changes": 3
+    },
     {
       "date": "2026-12-13T06:44:17.304Z",
       "cycle": 14,
@@ -111,19 +122,8 @@
         "Manifest version: 2.0.20261015"
       ],
       "changes": 4
-    },
-    {
-      "date": "2026-10-15T17:09:40.135Z",
-      "cycle": 5,
-      "fixes": [
-        "SW Cache bumped to v8",
-        "Weekly accent rotated: Aurora Purple",
-        "UI Badge updated: Theme Aurora Purple, Cache v8",
-        "Manifest version: 2.0.20261015"
-      ],
-      "changes": 4
     }
   ],
-  "lastRunDate": "2026-12-13T06:44:17.304Z",
+  "lastRunDate": "2026-12-26T20:38:13.314Z",
   "totalChanges": 3
 }
